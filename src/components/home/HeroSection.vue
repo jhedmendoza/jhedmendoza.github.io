@@ -49,7 +49,7 @@ export default {
   components: { ThemeToggle, HeroCodeField },
   data() {
     return {
-      typedItems: ['a Web Developer', 'a Freelancer', 'a Dreamer', 'a Father'],
+      typedItems: ['a Software Engineer', 'a Freelancer', 'a Dreamer', 'a Father'],
       typedText: '',
       typedIndex: 0,
       charIndex: 0,
