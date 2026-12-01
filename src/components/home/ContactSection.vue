@@ -20,7 +20,7 @@
           <ul class="contact-details">
             <li>
               <span class="contact-details-label">Email</span>
-              <a href="mailto:jhed.adrine@gmail.com">jhed.adrine@gmail.com</a>
+              <a href="mailto:jhed.mendoza@hotmail.com">jhed.mendoza@hotmail.com</a>
             </li>
             <li>
               <span class="contact-details-label">Based in</span>
