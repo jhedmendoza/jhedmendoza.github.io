@@ -109,6 +109,17 @@ const JOBS = [
     continues: true
   },
   {
+    role: 'PHP Developer',
+    company: 'Upwork',
+    location: 'United Kingdom',
+    mode: 'Remote',
+    type: 'Freelance',
+    start: '2020-05-01',
+    end: '2022-10-01',
+    monthOnly: true,
+    summary: 'Configured an AWS EC2 staging environment, migrated the payment gateway from PayPal to Chargebee, and integrated the Vimeo API for video functionality.'
+  },
+  {
     role: 'Senior Web Developer',
     company: 'Gameloft Philippines, Inc.',
     location: 'Makati City',
