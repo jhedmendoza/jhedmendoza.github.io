@@ -99,17 +99,6 @@ const JOBS = [
   },
   {
     role: 'PHP Developer',
-    company: 'Hybrid Anchor',
-    location: 'United Kingdom',
-    mode: 'Remote',
-    type: 'Part-time',
-    start: '2022-04-01',
-    end: '2022-08-01',
-    monthOnly: true,
-    continues: true
-  },
-  {
-    role: 'PHP Developer',
     company: 'Upwork',
     location: 'United Kingdom',
     mode: 'Remote',
