@@ -115,7 +115,7 @@ const JOBS = [
     mode: 'Remote',
     type: 'Freelance',
     start: '2020-05-01',
-    end: '2022-10-01',
+    end: '2020-10-01',
     monthOnly: true,
     summary: 'Configured an AWS EC2 staging environment, migrated the payment gateway from PayPal to Chargebee, and integrated the Vimeo API for video functionality.'
   },
